@@ -1,20 +1,17 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 纸上打飞机 (Paper Plane Strike) 🛩️
 
-# Run and deploy your AI Studio app
+这是一款现代化的、移动端优先的“纸上打飞机”经典复刻游戏。
 
-This contains everything you need to run your app locally.
+## 游戏特点
+- **单机 AI 对战**：内置智能打击逻辑。
+- **双语支持**：中文与英文一键切换。
+- **响应式设计**：完美适配手机、平板和桌面浏览器。
+- **战后分析**：游戏结束后可查看敌我分布，复盘战局。
 
-View your app in AI Studio: https://ai.studio/apps/drive/1XsvZnAQvteqdq3r-0IxUosR-Cya5s-u2
+## 如何运行
+只需在浏览器中打开 `index.html` 即可开始战斗！
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## 开发环境
+- 原生 JavaScript / TypeScript
+- React (通过 ESM 引入)
+- Tailwind CSS

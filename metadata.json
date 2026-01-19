@@ -1,5 +1,6 @@
 {
   "name": "Paper Plane Strike",
+  "version": "1.0.0",
   "description": "A modern, mobile-first rendition of the classic 'Paper Plane' battle game, featuring strategic AI, responsive design, and smooth animations.",
   "requestFramePermissions": []
 }

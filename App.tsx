@@ -1,4 +1,5 @@
 
+// Paper Plane Strike - v1.0.0
 import React, { useState, useEffect, useCallback } from 'react';
 import { 
   CellStatus, 
